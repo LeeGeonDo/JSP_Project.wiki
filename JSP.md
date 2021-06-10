@@ -7,5 +7,5 @@ HTML과 JAVA의 문법이 혼합된 형식이다.<br><br>
   주소 뒤에 파라미터도 같이 날라감<br>
     > 예제 : <www.example.com?id=mommoo&pass=1234>
 
-2. POST방식 : 본문이 같이, 한계가 없다. 날라가며 보안상 유용<br>
+2. POST방식 : 본문이 같이 전송되며, 한계가 없다. 보안상 유용하다<br>
     > 예제 : <www.example.com>

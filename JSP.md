@@ -21,20 +21,20 @@ presentation(View)에 좋다.<br>
 **지시어**란 JSP에서 해당 페이지를 어떻게 처리할 것인가에 대한 설정 정보들을 지정
 
 ### 1. page 지시어<br>
-* `<%@ page language="java" %>`
-스크립트에서 사용할 언어 설정<br>
-* `<%@ page import="java.util.*, java.io.*" %>` 
-JSP페이지 내에서 사용할 패키지 또는 클래스를 import 하는데 사용<br>
-* `<%@ page contentType="text/html" %>` 
-JSP페이지를 주고 받을 때 사용되는 문서형식 ( 그 외 image/gif, video/avi식의 type/subtype으로 지정가능하다 )<br>
-* `<%@ page pageEncoding="euc-kr" %>`
-문자셋 인코딩 방식을 지정해준다. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<%@ page contentType="text/html;charset=euc-kr" %>` 과 같이 쓸 수 있다.
-* `<%@ page info="다음과 같이 이페이지에 대해서 설명" %>` 
-해당 전체 페이지에 대해서 설명해주고 싶은 주석<br>
+ * `<%@ page language="java" %>`
+ 스크립트에서 사용할 언어 설정<br>
+ * `<%@ page import="java.util.*, java.io.*" %>` 
+ JSP페이지 내에서 사용할 패키지 또는 클래스를 import 하는데 사용<br>
+ * `<%@ page contentType="text/html" %>` 
+ JSP페이지를 주고 받을 때 사용되는 문서형식 ( 그 외 image/gif, video/avi식의 type/subtype으로 지정가능하다 )<br>
+ * `<%@ page pageEncoding="euc-kr" %>`
+ 문자셋 인코딩 방식을 지정해준다. <br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<%@ page contentType="text/html;charset=euc-kr" %>` 과 같이 쓸 수 있다.
+ * `<%@ page info="다음과 같이 이페이지에 대해서 설명" %>` 
+ 해당 전체 페이지에 대해서 설명해주고 싶은 주석<br>
 
 ### 2. include 지시어<br>
-* `<%@ include file="header.jsp" %>` 다른 파일의 jsp의 소스파일을 가져와서 쓸 수 있다.
+ * `<%@ include file="header.jsp" %>` 다른 파일의 jsp의 소스파일을 가져와서 쓸 수 있다.
 
 ### 3. taglib 지시어<br>
 ?????????????????????

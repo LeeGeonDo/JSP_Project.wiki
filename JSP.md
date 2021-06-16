@@ -24,7 +24,7 @@ presentation(View)에 좋다.<br>
 `<%@ page language="java" %>` 스크립트에서 사용할 언어 설정<br>
 `<%@ page contentType="text/html" %>` JSP페이지를 주고 받을 때 사용되는 문서형식 ( 그 외 image/gif, video/avi식의 type/subtype으로 지정가능하다 )<br>
 `<%@ page import="java.util.*, java.io.*" %>` JSP페이지 내에서 사용할 패키지 또는 클래스를 import 하는데 사용<br>
-`<%@ page info="다음과 같이 이페이지에 대해서 설명" %>`<br>
+`<%@ page info="다음과 같이 이페이지에 대해서 설명" %>` 해당 전체 페이지에 대해서 설명해주고 싶은 주석<br>
 
 1. include 지시어
 

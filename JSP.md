@@ -28,10 +28,14 @@ JSP페이지 내에서 사용할 패키지 또는 클래스를 import 하는데 
 * `<%@ page contentType="text/html" %>` 
 JSP페이지를 주고 받을 때 사용되는 문서형식 ( 그 외 image/gif, video/avi식의 type/subtype으로 지정가능하다 )<br>
 * `<%@ page pageEncoding="euc-kr" %>`
-문자셋 인코딩 방식을 지정해준다.  `<%@ page contentType="text/html;charset=euc-kr" %>` 과 같이 쓸 수 있다.
+문자셋 인코딩 방식을 지정해준다. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<%@ page contentType="text/html;charset=euc-kr" %>` 과 같이 쓸 수 있다.
 * `<%@ page info="다음과 같이 이페이지에 대해서 설명" %>` 
 해당 전체 페이지에 대해서 설명해주고 싶은 주석<br>
 
-1. include 지시어
+2. include 지시어<br>
+* `<%@ include file="header.jsp" %>`
 
-1. taglib 지시어
+3. taglib 지시어<br>
+?????????????????????
+

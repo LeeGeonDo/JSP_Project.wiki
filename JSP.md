@@ -17,10 +17,15 @@ presentation(View)에 좋다.<br>
 2. POST방식 : 본문이 같이 전송되며, 한계가 없다. 보안상 유용하다<br>
     > 예제 : <www.example.com>
 
-## 3. 지시어
+## 3. 지시어 <%@ %>
+**지시어**란 JSP에서 해당 페이지를 어떻게 처리할 것인가에 대한 설정 정보들을 지정
+
 1. page 지시어<br>
 `<%@ page language="java" %>` 스크립트에서 사용할 언어 설정<br>
+`<%@ page contentType="text/html" %>` JSP페이지를 주고 받을 때 사용되는 문서형식 ( 그 외 image/gif, video/avi식의 type/subtype으로 지정가능하다 )
 `<%@ page import="java.util.*, java.io.*" %>` JSP페이지 내에서 사용할 패키지 또는 클래스를 import 하는데 사용
+`<%@ page info="다음과 같이 이페이지에 대해서 설명" %>`<br>
+
 1. include 지시어
 
 1. taglib 지시어

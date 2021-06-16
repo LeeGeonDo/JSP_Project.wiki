@@ -1,7 +1,14 @@
 # **JSP**
-## 1. JSP란
-HTML과 JAVA의 문법이 혼합된 형식이다.<br><br>
-기본적으로는 HTML 문법, <% %>부분은 JAVA문법<br>
+## 1. JSP와 Servlet의 차이<br>
+* JAVA<br>
+HTML코드안에 JAVA의 문법이 혼합된 형식이다.<br>
+presentation(View)에 좋다.<br>
+기본적으로는 HTML 문법, <% %>부분은 JAVA문법<br><br>
+* Sservlet<br>
+ JAVA코드안에 HTML의 문법이 혼합된 형식이다.<br>
+ data processing(Controller)에 좋다.<br>
+ DB와의 통신, Business Logic 호출, 데이터를 읽고 확인하는 작업 등에 유용하다.<br>
+
 ## 2. Request 메시지
 1. GET 방식 : 본문은 필요없고, 256byte 한계<br>
   주소 뒤에 파라미터도 같이 날라감<br>
